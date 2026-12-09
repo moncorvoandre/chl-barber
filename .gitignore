@@ -1,0 +1,8 @@
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+node_modules/
+
+# anotações pessoais (fica só no computador)
+README.md

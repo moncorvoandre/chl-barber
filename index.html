@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CHL Barber</title>
+  <meta name="description" content="CHL Barber: barbearia premium com Claudio Henrique, barbeiro profissional especialista em descoloração. Cortes, barba, químicas e planos mensais de assinatura." />
+  <meta name="theme-color" content="#0a0a0a" />
+  <meta property="og:title" content="CHL Barber — Mais que um corte, um estilo de vida." />
+  <meta property="og:description" content="Cortes, barba, químicas e planos mensais. Qualidade, estilo e confiança." />
+  <meta property="og:image" content="assets/logo.png" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== PRELOADER ===== -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <img src="assets/logo.webp" alt="" width="120" height="120" />
+      <span class="preloader__bar"><i></i></span>
+    </div>
+  </div>
+
+  <div class="cursor" aria-hidden="true"><span class="cursor__dot"></span><span class="cursor__ring"></span></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ===== NAV ===== -->
+  <header class="nav" id="nav">
+    <div class="nav__wrap">
+      <a href="#inicio" class="nav__brand" aria-label="CHL Barber — início">
+        <!-- Natal: logo com gorro. Para voltar à logo normal, troque por:
+             <img src="assets/logo.webp" alt="" width="44" height="44" /> -->
+        <img class="nav__logo--natal" src="assets/logo-natal.webp" alt="" width="46" height="54" />
+        <span>CHL <em>barber</em></span>
+      </a>
+
+      <nav class="nav__links" aria-label="Principal">
+        <a href="#sobre">Sobre mim</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#planos">Planos</a>
+        <a href="#local">Venha nos conhecer</a>
+      </nav>
+
+      <div class="nav__actions">
+        <a class="icon-btn" data-ig href="#" target="_blank" rel="noopener" aria-label="Instagram @chl_barberr">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" class="fill"/></svg>
+        </a>
+        <a class="icon-btn icon-btn--gold magnetic" data-wa="Olá, Claudio! Vim pelo site e queria tirar uma dúvida." href="#" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+          <svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s1 2.6 1.1 2.7c.1.2 1.9 2.9 4.6 4 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.3Z"/></svg>
+        </a>
+        <button class="nav__burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mmenu" id="mobileMenu" aria-hidden="true">
+    <nav>
+      <a href="#sobre"><small>01</small>Sobre mim</a>
+      <a href="#servicos"><small>02</small>Serviços</a>
+      <a href="#planos"><small>03</small>Planos</a>
+      <a href="#local"><small>04</small>Venha nos conhecer</a>
+    </nav>
+    <div class="mmenu__foot">
+      <a class="btn btn--gold" data-wa="Olá, Claudio! Vim pelo site e queria tirar uma dúvida." href="#" target="_blank" rel="noopener">Falar no WhatsApp</a>
+      <a class="mmenu__ig" data-ig href="#" target="_blank" rel="noopener">@chl_barberr</a>
+    </div>
+  </div>
+
+  <main>
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="inicio">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="hero__lines" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow" data-reveal><span class="eyebrow__line"></span>Barbearia CHL · Anchieta, RJ</p>
+          <h1 class="hero__title">
+            <span class="line"><span data-hero>Mais que</span></span>
+            <span class="line"><span data-hero>um corte,</span></span>
+            <span class="line"><span data-hero class="gold-text">um estilo</span></span>
+            <span class="line"><span data-hero class="gold-text">de vida.</span></span>
+          </h1>
+          <p class="hero__lead" data-reveal style="--d:.9s">Qualidade, confiança e atendimento que faz a diferença. Cada detalhe pensado para você sair daqui do jeito que imaginou.</p>
+          <div class="hero__cta" data-reveal style="--d:1.05s">
+            <a class="btn btn--gold magnetic" data-wa="Olá, Claudio! Vim pelo site e queria tirar uma dúvida." href="#" target="_blank" rel="noopener">
+              <svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s1 2.6 1.1 2.7c.1.2 1.9 2.9 4.6 4 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.3Z"/></svg>
+              Falar no WhatsApp
+            </a>
+            <a class="btn btn--ghost magnetic" href="#planos">Conhecer os planos</a>
+          </div>
+        </div>
+
+        <div class="hero__badge" data-reveal="zoom" style="--d:.4s">
+          <div class="badge" data-parallax="-0.06">
+            <svg class="badge__ring" viewBox="0 0 400 400" aria-hidden="true">
+              <defs><path id="circ" d="M200,200 m-176,0 a176,176 0 1,1 352,0 a176,176 0 1,1 -352,0"/></defs>
+              <text><textPath href="#circ" startOffset="0">QUALIDADE · ESTILO · CONFIANÇA · SEU ESTILO, NOSSA ATITUDE · QUALIDADE · ESTILO · CONFIANÇA ·</textPath></text>
+            </svg>
+            <div class="badge__halo"></div>
+            <img class="badge__logo" src="assets/logo.webp" alt="Logo Barbearia CHL Barber" width="520" height="520" />
+            <span class="badge__shine"></span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#sobre" class="scroll-cue" aria-label="Rolar para a próxima seção"><span></span>Role</a>
+    </section>
+
+    <!-- ===== MARQUEE ===== -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Corte disfarçado</span><i>✦</i><span>Barba</span><i>✦</i><span>Descoloração</span><i>✦</i><span>Pigmentação</span><i>✦</i><span>Reflexo</span><i>✦</i><span>Nevou</span><i>✦</i><span>Sobrancelha</span><i>✦</i>
+        <span>Corte disfarçado</span><i>✦</i><span>Barba</span><i>✦</i><span>Descoloração</span><i>✦</i><span>Pigmentação</span><i>✦</i><span>Reflexo</span><i>✦</i><span>Nevou</span><i>✦</i><span>Sobrancelha</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ===== SOBRE ===== -->
+    <section class="about section" id="sobre">
+      <div class="container about__grid">
+        <div class="about__media" data-reveal="left">
+          <div class="about__arch" aria-hidden="true"></div>
+          <svg class="about__dash" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="96"/></svg>
+          <img class="about__photo" data-parallax="0.05" src="assets/claudio.webp" alt="Claudio Henrique, barbeiro da CHL Barber" width="1315" height="1358" loading="lazy" />
+          <div class="about__tag about__tag--a">
+            <span class="about__tag-ico">❄</span>
+            <span><b>Especialista</b>em descoloração</span>
+          </div>
+          <div class="about__tag about__tag--b">
+            <span class="about__tag-ico">✂</span>
+            <span><b>Barbeiro</b>profissional</span>
+          </div>
+        </div>
+
+        <div class="about__copy">
+          <p class="eyebrow" data-reveal><span class="eyebrow__line"></span>Sobre mim</p>
+          <h2 class="title" data-reveal style="--d:.1s">Claudio <span class="gold-text">Henrique</span></h2>
+          <p class="script" data-reveal style="--d:.2s">Apaixonado pela minha profissão.</p>
+          <div class="about__text" data-reveal style="--d:.3s">
+            <p>Sou barbeiro profissional e criei a <strong>CHL Barber</strong> para oferecer mais do que um corte: uma experiência. Cada cliente que senta na minha cadeira recebe atenção total, do primeiro papo ao acabamento final.</p>
+            <p>Minha especialidade é a <strong>descoloração</strong>: platinado, nevou, reflexo e pigmentação, sempre com produtos de qualidade e técnica para cuidar do fio.</p>
+          </div>
+
+          <ul class="pillars" data-reveal style="--d:.4s">
+            <li><span>01</span><div><b>Qualidade</b><p>Acabamento preciso, do degradê à navalha.</p></div></li>
+            <li><span>02</span><div><b>Estilo</b><p>Corte pensado para o seu rosto e a sua rotina.</p></div></li>
+            <li><span>03</span><div><b>Confiança</b><p>Sem pressa: cada cliente recebe o tempo que merece.</p></div></li>
+          </ul>
+
+          <div class="about__sign" data-reveal style="--d:.5s">
+            <span class="script script--sign">Claudio Henrique</span>
+            <a class="link-ig" data-ig href="#" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" class="fill"/></svg>
+              @chl_barberr
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SERVIÇOS ===== -->
+    <section class="services section" id="servicos">
+      <div class="container">
+        <header class="section__head">
+          <p class="eyebrow eyebrow--center" data-reveal><span class="eyebrow__line"></span>Tabela de preços<span class="eyebrow__line"></span></p>
+          <h2 class="title" data-reveal style="--d:.1s">Serviços</h2>
+          <p class="section__sub" data-reveal style="--d:.2s">Do corte clássico às químicas. Escolha o seu.</p>
+        </header>
+
+        <div class="tabs" data-reveal style="--d:.25s" role="tablist" aria-label="Categorias de serviço">
+          <button class="tabs__btn is-active" role="tab" aria-selected="true" aria-controls="tab-servicos" id="t-servicos" data-tab="servicos">Serviços</button>
+          <button class="tabs__btn" role="tab" aria-selected="false" aria-controls="tab-combos" id="t-combos" data-tab="combos">Combos</button>
+          <button class="tabs__btn" role="tab" aria-selected="false" aria-controls="tab-quimicas" id="t-quimicas" data-tab="quimicas">Químicas</button>
+          <span class="tabs__ink" aria-hidden="true"></span>
+        </div>
+
+        <div class="menu-card" data-reveal style="--d:.3s">
+          <span class="menu-card__corner tl"></span><span class="menu-card__corner tr"></span>
+          <span class="menu-card__corner bl"></span><span class="menu-card__corner br"></span>
+
+          <ul class="price-list is-active" id="tab-servicos" role="tabpanel" aria-labelledby="t-servicos">
+            <li><span class="pl__name">Corte disfarçado + tesoura</span><span class="pl__dots"></span><span class="pl__price"><small>R$</small>50,00</span></li>
+            <li><span class="pl__name">Corte disfarçado</span><span class="pl__dots"></span><span class="pl__price"><small>R$</small>45,00</span></li>
+            <li><span class="pl__name">Barba</span><span class="pl__dots"></span><span class="pl__price"><small>R$</small>45,00</span></li>
+            <li><span class="pl__name">Sobrancelha</span><span class="pl__dots"></span><span class="pl__price"><small>R$</small>15,00</span></li>
+            <li><span class="pl__name">Pézinho</span><span class="pl__dots"></span><span class="pl__price"><small>R$</small>25,00</span></li>
+          </ul>
+          <ul class="price-list" id="tab-combos" role="tabpanel" aria-labelledby="t-combos" hidden>
+            <li><span class="pl__name">Corte + barba</span><span class="pl__dots"></span><span class="pl__price"><small>R$</small>70,00</span></li>
+            <li><span class="pl__name">Corte + sobrancelha</span><span class="pl__dots"></span><span class="pl__price"><small>R$</small>55,00</span></li>
+            <li><span class="pl__name">Corte + barba + sobrancelha</span><span class="pl__dots"></span><span class="pl__price"><small>R$</small>75,00</span></li>
+            <li><span class="pl__name">Barba + pézinho + sobrancelha</span><span class="pl__dots"></span><span class="pl__price"><small>R$</small>65,00</span></li>
+            <li><span class="pl__name">Corte + pigmentação</span><span class="pl__dots"></span><span class="pl__price"><small>R$</small>65,00</span></li>
+          </ul>
+          <ul class="price-list" id="tab-quimicas" role="tabpanel" aria-labelledby="t-quimicas" hidden>
+            <li><span class="pl__name">Tonaliza color</span><span class="pl__dots"></span><span class="pl__price"><small>R$</small>100,00</span></li>
+            <li><span class="pl__name">Reflexo</span><span class="pl__dots"></span><span class="pl__price"><small>R$</small>100,00</span></li>
+            <li><span class="pl__name">Nevou</span><span class="pl__dots"></span><span class="pl__price"><small>R$</small>100,00</span></li>
+            <li><span class="pl__name">Pigmentação</span><span class="pl__dots"></span><span class="pl__price"><small>R$</small>25,00</span></li>
+          </ul>
+
+          <div class="menu-card__foot">
+            <span>Atendimento por ordem de chegada</span>
+            <a class="btn btn--line magnetic" href="#planos">Quer hora marcada? Veja os planos →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PLANOS ===== -->
+    <section class="plans section" id="planos">
+      <div class="plans__bg" aria-hidden="true"></div>
+      <div class="container">
+        <header class="section__head">
+          <p class="eyebrow eyebrow--center" data-reveal><span class="eyebrow__line"></span>Clube CHL Barber<span class="eyebrow__line"></span></p>
+          <h2 class="title" data-reveal style="--d:.1s">Planos <span class="gold-text">mensais</span></h2>
+          <p class="section__sub" data-reveal style="--d:.2s">Assinante tem hora marcada e não pega fila. Escolha o plano ideal e mantenha o visual sempre em dia.</p>
+        </header>
+
+        <div class="plans__grid">
+          <!-- BÁSICO -->
+          <article class="plan tilt" data-reveal style="--d:.1s">
+            <div class="plan__inner">
+              <div class="plan__ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></svg></div>
+              <h3 class="plan__name">Básico</h3>
+              <p class="plan__tag">Prático e essencial</p>
+              <p class="plan__price"><small>R$</small>99<span>,99</span><em>/mês</em></p>
+              <ul class="plan__list">
+                <li><b>4 cortes</b> por mês</li>
+                <li><b>Hora marcada</b>, sem fila</li>
+                <li><b>10% de desconto</b> em serviços extras</li>
+              </ul>
+              <p class="plan__note">Simplicidade e qualidade para o seu dia a dia.</p>
+              <a class="btn btn--line btn--block magnetic" data-wa-plan="Básico" data-price="R$ 99,99" href="#" target="_blank" rel="noopener">Assinar Básico</a>
+            </div>
+          </article>
+
+          <!-- GOLD -->
+          <article class="plan plan--gold tilt" data-reveal style="--d:.2s">
+            <span class="plan__ribbon">Mais escolhido</span>
+            <div class="plan__inner">
+              <div class="plan__ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12l4 6-10 12L2 9l4-6Z"/><path d="M2 9h20M12 21 8 9l4-6 4 6-4 12"/></svg></div>
+              <h3 class="plan__name">Gold</h3>
+              <p class="plan__tag">Equilíbrio perfeito</p>
+              <p class="plan__price"><small>R$</small>129<span>,99</span><em>/mês</em></p>
+              <ul class="plan__list">
+                <li><b>4 cortes</b> por mês</li>
+                <li><b>4 barbas</b> por mês</li>
+                <li><b>Hora marcada</b>, sem fila</li>
+                <li><b>15% de desconto</b> em química e demais serviços</li>
+              </ul>
+              <p class="plan__note">O plano completo para quem busca mais cuidado e praticidade.</p>
+              <a class="btn btn--gold btn--block magnetic" data-wa-plan="Gold" data-price="R$ 129,99" href="#" target="_blank" rel="noopener">Assinar Gold</a>
+            </div>
+          </article>
+
+          <!-- MASTER -->
+          <article class="plan plan--master tilt" data-reveal style="--d:.3s">
+            <div class="plan__inner">
+              <div class="plan__ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 8 4.5 4L12 5l4.5 7L21 8l-2 11H5L3 8Z"/></svg></div>
+              <h3 class="plan__name">Master</h3>
+              <p class="plan__tag">Exclusivo e ilimitado</p>
+              <p class="plan__price"><small>R$</small>164<span>,99</span><em>/mês</em></p>
+              <ul class="plan__list">
+                <li><b>Cortes ilimitados</b></li>
+                <li><b>Barbas ilimitadas</b></li>
+                <li>Sobrancelha ilimitada</li>
+                <li><b>20% de desconto</b> em química</li>
+                <li>Brinde no aniversário <small>(hidratação ou lavagem premium)</small></li>
+                <li>Atendimento VIP com prioridade</li>
+              </ul>
+              <p class="plan__note">O máximo em benefícios para quem exige o melhor.</p>
+              <a class="btn btn--silver btn--block magnetic" data-wa-plan="Master" data-price="R$ 164,99" href="#" target="_blank" rel="noopener">Assinar Master</a>
+            </div>
+          </article>
+        </div>
+
+        <ul class="plans__info" data-reveal style="--d:.2s">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span>Cobrança <b>todo dia 5</b> de cada mês</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg><span>Planos <b>pessoais e intransferíveis</b></span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9L12 3Z"/></svg><span>Qualidade, atendimento <b>e confiança</b></span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== PARCEIROS ===== -->
+    <section class="partners" aria-label="Marcas parceiras">
+      <div class="container partners__wrap" data-reveal>
+        <span class="partners__label">Trabalhamos com</span>
+        <a href="https://www.instagram.com/probellecosmeticos/" target="_blank" rel="noopener">Probelle <em>Cosméticos</em></a>
+        <i aria-hidden="true">✦</i>
+        <a href="https://www.instagram.com/wmark.brasil/" target="_blank" rel="noopener">W<em>mark</em> Brasil</a>
+      </div>
+    </section>
+
+    <!-- ===== LOCAL ===== -->
+    <section class="local section" id="local">
+      <div class="container local__grid">
+        <div class="local__copy">
+          <p class="eyebrow" data-reveal><span class="eyebrow__line"></span>Endereço</p>
+          <h2 class="title" data-reveal style="--d:.1s">Venha nos <span class="gold-text">conhecer</span></h2>
+          <p class="section__sub section__sub--left" data-reveal style="--d:.2s">Um espaço pensado para você relaxar enquanto cuidamos do seu visual. Chega mais!</p>
+
+          <ul class="local__info" data-reveal style="--d:.3s">
+            <li>
+              <span class="local__ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 1 1 14 0c0 5.8-7 12-7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg></span>
+              <div><small>Endereço</small><p data-address></p></div>
+            </li>
+            <li>
+              <span class="local__ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+              <div><small>Horário</small><p data-hours></p></div>
+            </li>
+            <li>
+              <span class="local__ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span>
+              <div><small>WhatsApp</small><p><a data-wa="Olá, Claudio! Vim pelo site." data-phone-label href="#" target="_blank" rel="noopener"></a></p></div>
+            </li>
+          </ul>
+
+          <div class="local__cta" data-reveal style="--d:.4s">
+            <a class="btn btn--gold magnetic" data-directions href="#" target="_blank" rel="noopener">Como chegar</a>
+            <a class="btn btn--ghost magnetic" data-wa="Olá, Claudio! Vim pelo site e queria tirar uma dúvida." href="#" target="_blank" rel="noopener">Falar no WhatsApp</a>
+          </div>
+        </div>
+
+        <div class="local__map" data-reveal="right" style="--d:.2s">
+          <iframe data-map title="Mapa: localização da CHL Barber" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <span class="local__pin" aria-hidden="true"><img src="assets/logo.webp" alt="" width="64" height="64" /></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CTA FINAL ===== -->
+    <section class="final">
+      <div class="container final__inner" data-reveal>
+        <p class="script">Seu estilo, nossa atitude!</p>
+        <h2 class="final__title">Assine agora e faça parte do <span class="gold-text">Clube CHL Barber</span></h2>
+        <div class="final__cta">
+          <a class="btn btn--gold btn--lg magnetic" data-wa="Olá, Claudio! Quero fazer parte do Clube CHL Barber." href="#" target="_blank" rel="noopener">
+            <svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s1 2.6 1.1 2.7c.1.2 1.9 2.9 4.6 4 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.3Z"/></svg>
+            <span data-phone-label></span>
+          </a>
+          <a class="btn btn--ghost btn--lg magnetic" data-ig href="#" target="_blank" rel="noopener">
+            <svg class="ig-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" class="fill"/></svg>
+            @chl_barberr
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <a href="#inicio" class="footer__brand"><img src="assets/logo.webp" alt="CHL Barber" width="72" height="72" loading="lazy" /><span>Barbearia <b>CHL Barber</b><em>Seu estilo, nossa atitude!</em></span></a>
+      <nav class="footer__nav" aria-label="Rodapé">
+        <a href="#sobre">Sobre mim</a><a href="#servicos">Serviços</a><a href="#planos">Planos</a><a href="#local">Endereço</a>
+      </nav>
+      <div class="footer__social">
+        <a class="icon-btn" data-ig href="#" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" class="fill"/></svg>
+        </a>
+        <a class="icon-btn" data-wa="Olá, Claudio! Vim pelo site." href="#" target="_blank" rel="noopener" aria-label="WhatsApp">
+          <svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s1 2.6 1.1 2.7c.1.2 1.9 2.9 4.6 4 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.3Z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© <span data-year></span> CHL Barber · Claudio Henrique</span>
+      <a href="#inicio" class="to-top" aria-label="Voltar ao topo">Topo ↑</a>
+    </div>
+  </footer>
+
+  <!-- Botões flutuantes -->
+  <div class="float">
+    <a class="float__btn float__btn--wa" data-wa="Olá, Claudio! Vim pelo site e queria tirar uma dúvida." href="#" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+      <svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s1 2.6 1.1 2.7c.1.2 1.9 2.9 4.6 4 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.3Z"/></svg>
+      <span class="float__pulse"></span>
+    </a>
+  </div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
