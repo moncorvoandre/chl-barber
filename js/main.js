@@ -180,24 +180,4 @@ const CONFIG = {
     });
     btn.addEventListener("pointerleave", () => (btn.style.transform = ""));
   });
-
-  /* ---------- Cursor dourado ---------- */
-  const cursor = $(".cursor");
-  const dot = $(".cursor__dot");
-  const ring = $(".cursor__ring");
-  let mx = -100, my = -100, rx = -100, ry = -100;
-  addEventListener("pointermove", (e) => {
-    mx = e.clientX; my = e.clientY;
-    dot.style.transform = `translate3d(${mx}px, ${my}px, 0)`;
-  });
-  const loop = () => {
-    rx += (mx - rx) * 0.16; ry += (my - ry) * 0.16;
-    ring.style.transform = `translate3d(${rx}px, ${ry}px, 0)`;
-    requestAnimationFrame(loop);
-  };
-  loop();
-  document.addEventListener("pointerover", (e) => {
-    cursor.classList.toggle("is-hover", !!e.target.closest("a, button, .plan"));
-  });
-  document.addEventListener("pointerleave", () => { mx = my = -100; });
 })();
