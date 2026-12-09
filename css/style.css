@@ -611,7 +611,22 @@ body.is-ready .hero__title .line:nth-child(4) [data-hero] { transition-delay: .3
 .footer__nav a:hover { color: var(--gold-1); }
 .footer__social { display: flex; gap: 10px; }
 .footer__bottom { display: flex; justify-content: space-between; gap: 20px; margin-top: 44px; padding-top: 24px; border-top: 1px solid var(--line-soft); font-size: 13px; color: var(--dim); }
+.footer__bottom { align-items: center; }
 .to-top:hover { color: var(--gold-2); }
+.credit { letter-spacing: .04em; }
+.credit__name {
+  position: relative; margin-left: 4px;
+  font-weight: 700;
+  background: var(--gold-grad); background-size: 200% 100%;
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+  animation: goldShift 6s ease-in-out infinite;
+}
+.credit__name::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: -2px; height: 1px;
+  background: var(--gold-grad); transform: scaleX(0); transform-origin: right;
+  transition: transform .5s var(--ease);
+}
+.credit__name:hover::after { transform: scaleX(1); transform-origin: left; }
 
 /* ---------- Flutuantes ---------- */
 .float { position: fixed; right: 22px; bottom: 22px; z-index: 80; display: grid; gap: 12px; opacity: 0; transform: translateY(20px); pointer-events: none; transition: opacity .6s var(--ease), transform .6s var(--ease); }
